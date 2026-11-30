@@ -8,7 +8,7 @@ import { DriverPhotoComponent } from '../driver-photo/driver-photo.component';
 import { StandingsTable } from '../standings-table/standings-table';
 import { ResultsTab } from '../results-tab/results-tab';
 import { lapCount } from '../../assets/data/data';
-import { questionScores, QuestionScore } from '../../assets/data/scores';
+import { questionScores, QuestionScore, fmtProvisional } from '../../assets/data/scores';
 
 interface Question5Answer {
   player: Player;
@@ -24,6 +24,8 @@ interface Question5Answer {
 })
 export class Question5Component {
   public lapCount = lapCount;
+
+  readonly fmtProvisional = fmtProvisional;
 
   getScore(player: Player): QuestionScore {
     return questionScores[5][getPlayerKey(player)];

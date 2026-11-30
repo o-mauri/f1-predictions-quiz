@@ -52,7 +52,7 @@ export class Question17Component {
     {
       statement: 'The Drivers Championship is decided at the final race of the season',
       answer: false,
-      confirmed: false,
+      confirmed: true,
     },
   ];
 

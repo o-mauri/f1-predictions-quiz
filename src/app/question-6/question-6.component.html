@@ -15,7 +15,7 @@
         <div class="player-name-cell">{{ answer.player.name }}</div>
       </div>
       <div class="answer-header-right">
-        <div class="provisional-points-cell">{{ fmt(getScore(answer.player).provisional) }}</div>
+        <div class="provisional-points-cell">{{ fmtProvisional(getScore(answer.player)) }}</div>
         <div class="confirmed-points-cell" [class.confirmed-points-negative]="getScore(answer.player).confirmed === null">{{ fmt(getScore(answer.player).confirmed) }}</div>
       </div>
     </div>

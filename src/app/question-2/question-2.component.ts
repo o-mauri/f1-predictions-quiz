@@ -9,7 +9,7 @@ import { Teams } from '../../types/teams';
 import { ResultsTab } from '../results-tab/results-tab';
 import { StandingsTable } from '../standings-table/standings-table';
 import { constructorsStandings } from '../../assets/data/data';
-import { questionScores, QuestionScore } from '../../assets/data/scores';
+import { questionScores, QuestionScore, fmtProvisional } from '../../assets/data/scores';
 
 interface Question2Answer {
   player: Player;
@@ -26,6 +26,8 @@ interface Question2Answer {
 export class Question2Component {
 
   public constructors = constructorsStandings;
+
+  readonly fmtProvisional = fmtProvisional;
 
   getScore(player: Player): QuestionScore {
     return questionScores[2][getPlayerKey(player)];

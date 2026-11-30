@@ -14,47 +14,47 @@ export interface standing {
 export const driversChampionshiop: standing[] = [
     {
         driver: Drivers.georgeRussell,
-        count: 238,
+        count: 282,
         priority: 1
     },
     {
         driver: Drivers.kimiAntonelli,
-        count: 340,
+        count: 427,
         priority: 1
     },
     {
         driver: Drivers.lewisHamilton,
-        count: 229,
+        count: 275,
         priority: 2
     },
     {
         driver: Drivers.charlesLeclerc,
-        count: 215,
+        count: 256,
         priority: 1
     },
     {
         driver: Drivers.landoNorris,
-        count: 201,
+        count: 274,
         priority: 1
     },
     {
         driver: Drivers.oscarPiastri,
-        count: 138,
+        count: 182,
         priority: 1
     },
     {
         driver: Drivers.maxVerstappen,
-        count: 221,
+        count: 316,
         priority: 1
     },
     {
         driver: Drivers.isackHadjar,
-        count: 97,
+        count: 126,
         priority: 1
     },
     {
         driver: Drivers.liamLawson,
-        count: 75,
+        count: 91,
         priority: 1
     },
     {
@@ -74,12 +74,12 @@ export const driversChampionshiop: standing[] = [
     },
     {
         driver: Drivers.nicoHulkenberg,
-        count: 13,
+        count: 14,
         priority: 1
     },
     {
         driver: Drivers.gabrielBortoleto,
-        count: 10,
+        count: 15,
         priority: 1
     },
     {
@@ -94,12 +94,12 @@ export const driversChampionshiop: standing[] = [
     },
     {
         driver: Drivers.pierreGasly,
-        count: 41,
+        count: 52,
         priority: 1
     },
     {
         driver: Drivers.francoColapinto,
-        count: 27,
+        count: 35,
         priority: 1
     },
     {
@@ -114,7 +114,7 @@ export const driversChampionshiop: standing[] = [
     },
     {
         driver: Drivers.carlosSainz,
-        count: 7,
+        count: 11,
         priority: 3
     },
     {
@@ -128,7 +128,7 @@ export const driversChampionshiop: standing[] = [
 export const constructorsStandings: standing[] = [
     {
         team: Teams.alpine,
-        count: 68,
+        count: 87,
         priority: 1
     },
     {
@@ -138,7 +138,7 @@ export const constructorsStandings: standing[] = [
     },
     {
         team: Teams.audi,
-        count: 23,
+        count: 29,
         priority: 1
     },
     {
@@ -148,37 +148,37 @@ export const constructorsStandings: standing[] = [
     },
     {
         team: Teams.ferrari,
-        count: 444,
+        count: 531,
         priority: 1
     },
     {
         team: Teams.haas,
-        count: 30,
+        count: 31,
         priority: 1
     },
     {
         team: Teams.mclaren,
-        count: 339,
-        priority: 1
+        count: 456,
+        priority: 2
     },
     {
         team: Teams.mercedes,
-        count: 578,
+        count: 709,
         priority: 1
     },
     {
         team: Teams.racingBulls,
-        count: 100,
+        count: 116,
         priority: 1
     },
     {
         team: Teams.redBull,
-        count: 332,
+        count: 456,
         priority: 1
     },
     {
         team: Teams.williams,
-        count: 12,
+        count: 16,
         priority: 1
     }
 ]
@@ -227,7 +227,7 @@ export const f15standings: standing[] =  [
     },
     {
         driver: Drivers.liamLawson,
-        count: 75,
+        count: 91,
         priority: 1
     },
     {
@@ -247,12 +247,12 @@ export const f15standings: standing[] =  [
     },
     {
         driver: Drivers.nicoHulkenberg,
-        count: 13,
+        count: 14,
         priority: 1
     },
     {
         driver: Drivers.gabrielBortoleto,
-        count: 10,
+        count: 15,
         priority: 1
     },
     {
@@ -267,12 +267,12 @@ export const f15standings: standing[] =  [
     },
     {
         driver: Drivers.pierreGasly,
-        count: 41,
+        count: 52,
         priority: 1
     },
     {
         driver: Drivers.francoColapinto,
-        count: 27,
+        count: 35,
         priority: 1
     },
     {
@@ -287,7 +287,7 @@ export const f15standings: standing[] =  [
     },
     {
         driver: Drivers.carlosSainz,
-        count: 7,
+        count: 11,
         priority: 3
     },
     {
@@ -302,112 +302,112 @@ export const f15standings: standing[] =  [
 export const lapCount: standing[] = [
         {
         driver: Drivers.georgeRussell,
-        count: 934,
+        count: 1239,
         priority: 1
     },
     {
         driver: Drivers.kimiAntonelli,
-        count: 1018,
+        count: 1323,
         priority: 1
     },
     {
         driver: Drivers.lewisHamilton,
-        count: 972,
+        count: 1276,
         priority: 1
     },
     {
         driver: Drivers.charlesLeclerc,
-        count: 953,
+        count: 1258,
         priority: 1
     },
     {
         driver: Drivers.landoNorris,
-        count: 886,
+        count: 1191,
         priority: 1
     },
     {
         driver: Drivers.oscarPiastri,
-        count: 892,
+        count: 1197,
         priority: 1
     },
     {
         driver: Drivers.maxVerstappen,
-        count: 856,
+        count: 1161,
         priority: 1
     },
     {
         driver: Drivers.isackHadjar,
-        count: 738,
+        count: 1043,
         priority: 1
     },
     {
         driver: Drivers.liamLawson,
-        count: 967,
+        count: 1271,
         priority: 1
     },
     {
         driver: Drivers.arvidLindblad,
-        count: 946,
+        count: 1160,
         priority: 1
     },
     {
         driver: Drivers.fernandoAlonso,
-        count: 814,
+        count: 1027,
         priority: 1
     },
     {
         driver: Drivers.lanceStroll,
-        count: 634,
+        count: 799,
         priority: 1
     },
     {
         driver: Drivers.nicoHulkenberg,
-        count: 855,
+        count: 1158,
         priority: 1
     },
     {
         driver: Drivers.gabrielBortoleto,
-        count: 902,
+        count: 1204,
         priority: 1
     },
     {
         driver: Drivers.estebanOcon,
-        count: 989,
+        count: 1044,
         priority: 1
     },
     {
         driver: Drivers.oliverBearman,
-        count: 855,
+        count: 1102,
         priority: 1
     },
     {
         driver: Drivers.pierreGasly,
-        count: 946,
+        count: 1249,
         priority: 1
     },
     {
         driver: Drivers.francoColapinto,
-        count: 965,
+        count: 1247,
         priority: 1
     },
     {
         driver: Drivers.valtteriBottas,
-        count: 662,
+        count: 856,
         priority: 1
     },
     {
         driver: Drivers.sergioPerez,
-        count: 835,
+        count: 1102,
         priority: 1
     },
     {
         driver: Drivers.carlosSainz,
-        count: 941,
+        count: 1242,
         priority: 1
     },
     {
         driver: Drivers.alexanderAlbon,
-        count: 836,
+        count: 1087,
         priority: 1
     },
 ]

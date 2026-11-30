@@ -10,7 +10,7 @@ import { DriverPhotoComponent } from '../driver-photo/driver-photo.component';
 import { ResultsTab } from '../results-tab/results-tab';
 import { StandingsTable } from '../standings-table/standings-table';
 import { f15standings } from '../../assets/data/data';
-import { questionScores, QuestionScore } from '../../assets/data/scores';
+import { questionScores, QuestionScore, fmtProvisional } from '../../assets/data/scores';
 
 interface Question19Answer {
   player: Player;
@@ -27,6 +27,8 @@ interface Question19Answer {
 export class Question19Component {
 
   public f15standings = f15standings;
+
+  readonly fmtProvisional = fmtProvisional;
 
   getScore(player: Player): QuestionScore {
     return questionScores[19][getPlayerKey(player)];
