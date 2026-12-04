@@ -17,6 +17,12 @@ function c(confirmed: number): QuestionScore {
   return { provisional: 0, confirmed };
 }
 
+/** Provisional cell text; blank once the score is confirmed with nothing left provisional */
+export function fmtProvisional(score: QuestionScore): string {
+  if (score.confirmed !== null && score.provisional === 0) return '';
+  return score.provisional >= 0 ? `+${score.provisional}` : `${score.provisional}`;
+}
+
 /** All-zero scores for all players */
 function z(): QuestionPlayerScores {
   return {
@@ -52,13 +58,13 @@ function z(): QuestionPlayerScores {
 export const questionScores: Record<number, QuestionPlayerScores> = {
   // ── Q1: World Champion ─────────────────────────────────────────────────────
   1: {
-    kundan:  s(5),
-    anna:    s(5),
-    jazz:    s(0),
+    kundan:  s(1),
+    anna:    s(1),
+    jazz:    s(5),
     omar:    s(0),
     joe:     s(0),
-    michael: s(0),
-    koli:    s(0),
+    michael: s(5),
+    koli:    s(5),
   },
 
   // ── Q2: Constructors 6th ───────────────────────────────────────────────────
@@ -74,13 +80,13 @@ export const questionScores: Record<number, QuestionPlayerScores> = {
 
   // ── Q3: Drivers 4th ────────────────────────────────────────────────────────
   3: {
-    kundan:  s(10),
+    kundan:  s(1),
     anna:    s(0),
-    jazz:    s(1),
-    omar:    s(5),
-    joe:     s(1),
-    michael: s(5),
-    koli:    s(1),
+    jazz:    s(5),
+    omar:    s(10),
+    joe:     s(5),
+    michael: s(1),
+    koli:    s(5),
   },
 
   // ── Q4: Most DOTD awards ───────────────────────────────────────────────────
@@ -96,13 +102,13 @@ export const questionScores: Record<number, QuestionPlayerScores> = {
 
   // ── Q5: Most laps raced ──────────────────────────────────────────────────────
   5: {
-    kundan:  s(1),
+    kundan:  s(4),
     anna:    s(0),
-    jazz:    s(15),
-    omar:    s(1),
-    joe:     s(1),
-    michael: s(1),
-    koli:    s(15),
+    jazz:    s(18),
+    omar:    s(4),
+    joe:     s(4),
+    michael: s(4),
+    koli:    s(18),
   },
 
   // ── Q6: Every Podium driver ────────────────────────────────────────────────
@@ -118,13 +124,13 @@ export const questionScores: Record<number, QuestionPlayerScores> = {
 
   // ── Q7: Every Q1 elimination ───────────────────────────────────────────────
   7: {
-    kundan:  s(-6, 51),
-    anna:    s(-6, 27),
-    jazz:    s(-6, 35),
-    omar:    s(-9, 67),
-    joe:     s(-9, 51),
-    michael: s(-3, -5),
-    koli:    s(-6, 3),
+    kundan:  s(-3, 56),
+    anna:    s(-3, 32),
+    jazz:    s(-3, 40),
+    omar:    s(-6, 72),
+    joe:     s(-6, 56),
+    michael: s(0, 0),
+    koli:    s(-3, 8),
   },
 
   // ── Q8: Most chaotic race weekends ─────────────────────────────────────────
@@ -145,7 +151,7 @@ export const questionScores: Record<number, QuestionPlayerScores> = {
     jazz:    c(-40),
     omar:    c(-20),
     joe:     c(-40),
-    michael: c(-25),
+    michael: c(-30),
     koli:    c(-20),
   },
 
@@ -156,7 +162,7 @@ export const questionScores: Record<number, QuestionPlayerScores> = {
     jazz:    c(10),
     omar:    c(2),
     joe:     c(10),
-    michael: c(15),
+    michael: c(17),
     koli:    c(16),
   },
 
@@ -195,13 +201,13 @@ export const questionScores: Record<number, QuestionPlayerScores> = {
 
   // ── Q14: Team mate battles (sub-scores / +5 badges in component) ───────────
   14: {
-    kundan:  s(20),
-    anna:    s(20),
+    kundan:  s(25),
+    anna:    s(25),
     jazz:    s(25),
-    omar:    s(30),
-    joe:     s(20),
-    michael: s(30),
-    koli:    s(25),
+    omar:    s(35),
+    joe:     s(25),
+    michael: s(35),
+    koli:    s(30),
   },
 
   // ── Q15: Australian GP podium (per-driver pts in component) ────────────────
@@ -220,18 +226,18 @@ export const questionScores: Record<number, QuestionPlayerScores> = {
 
   // ── Q17: True or False ─────────────────────────────────────────────────────
   17: {
-    kundan:  s(15),
-    anna:    s(15,5),
-    jazz:    s(15,5),
+    kundan:  s(10, 5),
+    anna:    s(10, 10),
+    jazz:    s(10, 10),
     omar:    s(10,5),
-    joe:     s(15,5),
+    joe:     s(10, 10),
     michael: s(5,5),
-    koli:    s(10,5),
+    koli:    s(5, 10),
   },
 
   // ── Q18: Wet races (interRaces/wetRaces arrays in component) ───────────────
   18: {
-    kundan:  c(5),
+    kundan:  c(10),
     anna:    s(),
     jazz:    s(),
     omar:    c(5),
@@ -244,11 +250,11 @@ export const questionScores: Record<number, QuestionPlayerScores> = {
   19: {
     kundan:  s(0),
     anna:    s(0),
-    jazz:    s(1),
-    omar:    s(8),
+    jazz:    s(4),
+    omar:    s(6),
     joe:     s(0),
     michael: s(0),
-    koli:    s(6),
+    koli:    s(8),
   },
 
   // ── Q20: Grand Slam gamble ─────────────────────────────────────────────────

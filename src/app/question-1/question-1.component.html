@@ -15,7 +15,7 @@
       <td class="player-icon-cell"><app-player-icon [player]="answer.player" size="large" variant="image" /></td>
       <td class="driver-photo-cell"><app-driver-photo [driver]="answer.driver" size="med" variant="circular" /></td>
       <td class="driver-name-cell">{{ answer.driver.longName }}</td>
-      <td class="provisional-points-cell">{{ fmt(getScore(answer.player).provisional) }}</td>
+      <td class="provisional-points-cell">{{ fmtProvisional(getScore(answer.player)) }}</td>
       <td class="confirmed-points-cell" [class.confirmed-points-negative]="getScore(answer.player).confirmed === null">{{ fmt(getScore(answer.player).confirmed) }}</td>
     </tr>
   }

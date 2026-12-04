@@ -6,7 +6,7 @@ import { QuestionTitleComponent } from '../question-title/question-title.compone
 import { PlayerIconComponent } from '../player-icon/player-icon.component';
 import { DriverPhotoComponent } from '../driver-photo/driver-photo.component';
 import { CommonModule } from '@angular/common';
-import { questionScores, QuestionScore } from '../../assets/data/scores';
+import { questionScores, QuestionScore, fmtProvisional } from '../../assets/data/scores';
 
 interface Question7Answer {
   player: Player;
@@ -28,8 +28,10 @@ export class Question7Component {
     return this.allDrivers.filter((d) => !this.removeDrivers.includes(d));
   }
 
-  podiumDrivers: Driver[] = [Drivers.lanceStroll, Drivers.carlosSainz, Drivers.maxVerstappen, Drivers.valtteriBottas, Drivers.sergioPerez, Drivers.fernandoAlonso, Drivers.alexanderAlbon, Drivers.oliverBearman, Drivers.arvidLindblad, Drivers.gabrielBortoleto, Drivers.estebanOcon, Drivers.francoColapinto, Drivers.kimiAntonelli, Drivers.nicoHulkenberg, Drivers.isackHadjar
+  podiumDrivers: Driver[] = [Drivers.lanceStroll, Drivers.carlosSainz, Drivers.maxVerstappen, Drivers.valtteriBottas, Drivers.sergioPerez, Drivers.fernandoAlonso, Drivers.alexanderAlbon, Drivers.oliverBearman, Drivers.arvidLindblad, Drivers.gabrielBortoleto, Drivers.estebanOcon, Drivers.francoColapinto, Drivers.kimiAntonelli, Drivers.nicoHulkenberg, Drivers.isackHadjar, Drivers.pierreGasly
   ];
+
+  readonly fmtProvisional = fmtProvisional;
 
   getScore(player: Player): QuestionScore {
     return questionScores[7][getPlayerKey(player)];

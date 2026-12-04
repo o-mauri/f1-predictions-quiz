@@ -6,7 +6,7 @@ import { PlayerIconComponent } from '../player-icon/player-icon.component';
 import { QuestionTitleComponent } from '../question-title/question-title.component';
 import { DriverPhotoComponent } from '../driver-photo/driver-photo.component';
 import { RaceIconComponent } from '../race-icon/race-icon.component';
-import { questionScores, QuestionScore } from '../../assets/data/scores';
+import { questionScores, QuestionScore, fmtProvisional } from '../../assets/data/scores';
 import { Races } from '../../types/races';
 
 interface Question4Answer {
@@ -23,6 +23,8 @@ interface Question4Answer {
   imports: [QuestionTitleComponent, PlayerIconComponent, DriverPhotoComponent, RaceIconComponent],
 })
 export class Question4Component {
+
+  readonly fmtProvisional = fmtProvisional;
 
   getScore(player: Player): QuestionScore {
     return questionScores[4][getPlayerKey(player)];

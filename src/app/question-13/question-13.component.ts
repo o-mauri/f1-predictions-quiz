@@ -5,7 +5,7 @@ import { players, getPlayerKey } from '../../types/players';
 import { Races } from '../../types/races';
 import { Player, Race } from '../../types/main-types';
 import { RaceIconComponent } from '../race-icon/race-icon.component';
-import { questionScores, QuestionScore } from '../../assets/data/scores';
+import { questionScores, QuestionScore, fmtProvisional } from '../../assets/data/scores';
 
 interface Question13Answer {
   player: Player;
@@ -21,6 +21,8 @@ interface Question13Answer {
   imports: [QuestionTitleComponent, PlayerIconComponent, RaceIconComponent],
 })
 export class Question13Component {
+  readonly fmtProvisional = fmtProvisional;
+
   getScore(player: Player): QuestionScore {
     return questionScores[13][getPlayerKey(player)];
   }

@@ -10,7 +10,7 @@ import { DriverPhotoComponent } from '../driver-photo/driver-photo.component';
 import { ResultsTab } from '../results-tab/results-tab';
 import { StandingsTable } from '../standings-table/standings-table';
 import { driversChampionshiop } from '../../assets/data/data';
-import { questionScores, QuestionScore } from '../../assets/data/scores';
+import { questionScores, QuestionScore, fmtProvisional } from '../../assets/data/scores';
 
 interface Question1Answer {
   player: Player;
@@ -27,6 +27,8 @@ interface Question1Answer {
 export class Question1Component {
 
   public driversChampionship = driversChampionshiop;
+
+  readonly fmtProvisional = fmtProvisional;
 
   getScore(player: Player): QuestionScore {
     return questionScores[1][getPlayerKey(player)];

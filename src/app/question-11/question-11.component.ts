@@ -8,7 +8,7 @@ import { QuestionTitleComponent } from '../question-title/question-title.compone
 import { ResultsTab } from '../results-tab/results-tab';
 import { StandingsTable } from '../standings-table/standings-table';
 import { sprintStandings } from '../../assets/data/data';
-import { questionScores, QuestionScore } from '../../assets/data/scores';
+import { questionScores, QuestionScore, fmtProvisional } from '../../assets/data/scores';
 
 interface Question11Answer {
   player: Player;
@@ -24,6 +24,8 @@ interface Question11Answer {
 })
 export class Question11Component {
   public sprintStandings = sprintStandings;
+
+  readonly fmtProvisional = fmtProvisional;
 
   getScore(player: Player): QuestionScore {
     return questionScores[11][getPlayerKey(player)];

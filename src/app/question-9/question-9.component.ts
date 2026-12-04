@@ -46,7 +46,7 @@ export class Question9Component {
     { player: players.jazz,    team: Teams.mclaren,  dnfs: [Races.australia, Races.canada, Races.monaco, Races.hungary, Races.azerbaijan], doubleDnfs: [Races.china] },
     { player: players.omar,    team: Teams.ferrari,  dnfs: [Races.monaco, Races.barcelonaCatalunya, Races.italy, Races.madrid], doubleDnfs: [] },
     { player: players.joe,     team: Teams.mclaren,  dnfs: [Races.australia, Races.canada, Races.monaco, Races.hungary, Races.azerbaijan], doubleDnfs: [Races.china] },
-    { player: players.michael, team: Teams.alpine,   dnfs: [Races.miami, Races.singapore], doubleDnfs: [Races.azerbaijan] },
+    { player: players.michael, team: Teams.alpine,   dnfs: [Races.miami, Races.singapore, Races.unitedStates], doubleDnfs: [Races.azerbaijan] },
     { player: players.koli,    team: Teams.mercedes, dnfs: [Races.canada, Races.barcelonaCatalunya, Races.belgium, Races.bahrain], doubleDnfs: [] },
   ];
 }

@@ -6,7 +6,7 @@ import { QuestionTitleComponent } from '../question-title/question-title.compone
 import { PlayerIconComponent } from '../player-icon/player-icon.component';
 import { DriverPhotoComponent } from '../driver-photo/driver-photo.component';
 import { CommonModule } from '@angular/common';
-import { questionScores, QuestionScore } from '../../assets/data/scores';
+import { questionScores, QuestionScore, fmtProvisional } from '../../assets/data/scores';
 
 interface Question6Answer {
   player: Player;
@@ -29,6 +29,8 @@ export class Question6Component {
   }
 
   podiumDrivers: Driver[] = [Drivers.georgeRussell, Drivers.kimiAntonelli, Drivers.charlesLeclerc, Drivers.lewisHamilton, Drivers.oscarPiastri, Drivers.landoNorris, Drivers.maxVerstappen, Drivers.isackHadjar];
+
+  readonly fmtProvisional = fmtProvisional;
 
   getScore(player: Player): QuestionScore {
     return questionScores[6][getPlayerKey(player)];

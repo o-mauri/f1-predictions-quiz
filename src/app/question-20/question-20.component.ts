@@ -7,7 +7,7 @@ import { Drivers } from '../../types/drivers';
 import { players, getPlayerKey } from '../../types/players';
 import { PlayerIconComponent } from '../player-icon/player-icon.component';
 import { DriverPhotoComponent } from '../driver-photo/driver-photo.component';
-import { questionScores, QuestionScore } from '../../assets/data/scores';
+import { questionScores, QuestionScore, fmtProvisional } from '../../assets/data/scores';
 
 interface Question20Answer {
   player: Player;
@@ -22,6 +22,8 @@ interface Question20Answer {
   styleUrl: './question-20.component.scss',
 })
 export class Question20Component {
+  readonly fmtProvisional = fmtProvisional;
+
   getScore(player: Player): QuestionScore {
     return questionScores[20][getPlayerKey(player)];
   }

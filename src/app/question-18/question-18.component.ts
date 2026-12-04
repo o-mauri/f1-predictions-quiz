@@ -24,7 +24,7 @@ interface Question18Answer {
   imports: [QuestionTitleComponent, PlayerIconComponent, RaceIconComponent],
 })
 export class Question18Component {
-  interRaces: Race[] = [Races.canada];
+  interRaces: Race[] = [Races.canada, Races.saoPaulo];
   wetRaces: Race[] = [];
 
   readonly answers: Question18Answer[] = [
@@ -35,7 +35,7 @@ export class Question18Component {
       race2: Races.greatBritain,
       raceText2: 'X',
       race3: Races.saoPaulo,
-      raceText3: '',
+      raceText3: 'INT',
     },
     {
       player: players.anna,
